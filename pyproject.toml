@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-optimizer"
+version = "1.0.0"
+description = "AI-powered CLI for code optimization and documentation using Chain of Thought prompting"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "click>=8.1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+code-optimizer = "code_optimizer.cli:main"
